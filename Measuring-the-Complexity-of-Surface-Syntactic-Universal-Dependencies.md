@@ -14,3 +14,15 @@ The readableness of a text is usually measured by lexical diversity and syntacti
 The purpose of this project is to reflect the difference between SUD and UD schema with syntactic complexity measures. As discussed above, the syntactic structure under SUD is expected to be deeper (larger height of the dependency tree) and decentralized (evener distribution of centrality). But this assumption hasn’t been tested on empirical data yet. Does SUD really reduce the average dependency distance and so better satisfy the dependency length minimization principle? To what extent does SUD reduce the over centrality of the content words in distributing the dependents between content words and function words?
 
 
+# Literature
+
+* Marie-Catherine de Marneffe, Christopher Manning, Joakim Nivre, and Daniel Zeman (2021). [Universal Dependencies](https://doi.org/10.1162/coli_a_00402). Computational Linguistics 47(2): 255–308.
+* Kim Gerdes, Bruno Guillaume, Sylvain Kahane, and Guy Perrier. 2018. [SUD or Surface-Syntactic Universal Dependencies: An annotation scheme near-isomorphic to UD](https://aclanthology.org/W18-6008/). In Proceedings of the Second Workshop on Universal Dependencies (UDW 2018), pages 66–74, Brussels, Belgium. Association for Computational Linguistics.
+* Andreas Blombach, Stephanie Evert, Fotis Jannidis, Leonard Konle, Steffen Pielström and Thomas Proisl. 2022. [Exploring Lexical Complexities](https://dh2022.dhii.asia/dh2022bookofabsts.pdf) In Digital Humanities 2022. Conference Abstracts, 130–34. Tokyo.
+* Masanori Oya. 2021. [Three Types of Average Dependency Distances of Sentences in a Multilingual Parallel Corpus](https://aclanthology.org/2021.paclic-1.69/). In Proceedings of the 35th Pacific Asia Conference on Language, Information and Computation, pages 652–661, Shanghai, China. Association for Computational Lingustics.
+
+[The Universal Dependency Project](https://universaldependencies.org/)
+
+[The Surface Syntactic Universal Dependencies Project](https://surfacesyntacticud.org/)
+
+[Toolkit for measuring text complexity](https://github.com/tsproisl/textcomplexity.git)
