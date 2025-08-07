@@ -11,7 +11,14 @@ After converting the dependency direction of auxiliary verb (function word) and 
 ### Syntactic complexity measures
 The readableness of a text is usually measured by lexical diversity and syntactic complexity. Most of the established measures for syntactic complexity apply methods from graph theory like distance measures and centrality measures in analyzing dependency trees. For example, **average dependency distance** (Oya 2011) calculates the average distance of each token to its head. The **centrality score** of each token reveals its influence in the syntactic structure. For simpler sentences, the average dependency distance is expected to be smaller and the score of outdegree centrality lower. 
 
-The purpose of this project is to reflect the difference between SUD and UD schema with syntactic complexity measures. As discussed above, the syntactic structure under SUD is expected to be deeper (larger height of the dependency tree) and decentralized (evener distribution of centrality). But this assumption hasn’t been tested on empirical data yet. Does SUD really reduce the average dependency distance and so better satisfy the dependency length minimization principle? To what extent does SUD reduce the over centrality of the content words in distributing the dependents between content words and function words?
+### Purpose of the SUDcom project
+The SUDcom project attempts to quantitatively measure the difference between SUD and UD schema on syntactic complexity. As discussed above, SUD schema is expected to produce deeper (larger height of the dependency tree) and decentralized (evener distribution of centrality) syntactic structure than UD. But this assumption still lacks empirical evidence. Therefore SUDcom project carries out an experiment to test the following three hypotheses:
+
+* _Hypothesis a_: The syntactic trees under SUD schema are **deeper** than those under UD schema.
+
+* _Hypothesis b_: SUD schema reduces the average **dependency distance** and so better satisfies the dependency length minimization principle. 
+
+* _Hypothesis c_: SUD schema reduces the **centrality** of the content words in distributing the dependents between content words and function words. 
 
 
 # Literature
